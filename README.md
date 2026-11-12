@@ -1,4 +1,4 @@
-<h5>Short Description</h5>
+<!-- <h5>Short Description</h5>
 
 <h5>Module 1 Assignment - Personal Introduction Website (HTML Only)</h5>
 
@@ -36,16 +36,7 @@
 
 <h1>Step 9: Submission</h1>
 
-<p>For this assignment, you do not need to use GitHub. Submit the index.html file along with a full-page screenshot of the website showing content from top to bottom. If required, you may also explain briefly what you built.</p>
-
-
-
-
-
-
-
-
-
+<p>For this assignment, you do not need to use GitHub. Submit the index.html file along with a full-page screenshot of the website showing content from top to bottom. If required, you may also explain briefly what you built.</p> -->
 
 
 
