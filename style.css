@@ -3,10 +3,12 @@ table, th, td {
     /* border-radius: 1px; */
     border-collapse: collapse;
     color: black;
+    width: 450px;
 }
 th, td {
     background-color: #ffffff;
 }
 caption {
     color: #ffffff;
+    padding: 20px;
 }
