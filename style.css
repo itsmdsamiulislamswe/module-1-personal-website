@@ -1,9 +1,10 @@
 table, th, td {
-    border: 2px solid greenyellow;
+    border: 2px solid green;
     /* border-radius: 1px; */
     border-collapse: collapse;
     color: black;
     width: 450px;
+    height: 20px;
 }
 th, td {
     background-color: #ffffff;
